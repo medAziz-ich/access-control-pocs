@@ -7,3 +7,5 @@ Proof-of-concept scripts for access control vulnerabilities (IDOR, mass assignme
 ## Labs
 
 - [IDOR — User ID controlled by request parameter](./idor-user-id-param/)
+
+- [Unauthenticated admin panel access via X-Original-URL](./admin-panel-x-original-url/)
